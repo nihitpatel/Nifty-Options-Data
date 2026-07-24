@@ -1,0 +1,6 @@
+{
+  "name": "NiftyAPI Trading PWA",
+  "description": "Production-ready Nifty option chain API backend and mobile-first PWA trading interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
